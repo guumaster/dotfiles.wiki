@@ -1,1 +1,73 @@
-Accidentally deleted [this page](https://github.com/guumaster/new-dotfiles/wiki/Notes) with all the goodness. Hoping GitHub support is able to restore it. 
+ ## Installation list
+
+- Prepare your bare repo for config storage [instructions](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/)
+
+- Install Powerline fonts
+  - sudo apt-get install powerline
+  - add powerline fonts [instructions](https://github.com/powerline/fonts)
+  - add more nerd fonts [instructions](https://github.com/ryanoasis/nerd-fonts)
+
+- Warning with UTF weird error on powerline characters
+  - edit  `/usr/share/powerline/config_files/themes/powerline.json` and change segment_data > time > before > to "⏱ " instead of "⌚ " (some chars are wider and cause reload)
+
+- Install git diff-so-fancy [instructions](https://github.com/so-fancy/diff-so-fancy/)
+  
+- Install dircolors script [here](https://github.com/trapd00r/LS_COLORS)
+
+- Install gitignore.io [instructions](https://github.com/joeblau/gitignore.io)
+
+- Install more fonts [top-programming](https://github.com/hbin/top-programming-fonts)
+
+- install [todotxt-cli](http://todotxt.com/)
+
+
+## Zsh
+- Install oh-my-zsh
+  - Go to [ohmyzsh](http://ohmyz.sh/)
+- Change default shell to zsh
+  - `chsh -s $(which zsh)`
+- Install Powerlevel9k
+   - go to [Powerlevel9k](https://github.com/bhilburn/powerlevel9k)
+- Install antigen [instructions](https://github.com/zsh-users/antigen)
+
+
+## Tmux & tmuxinator
+- Change tmux to use zsh
+  - add to `.tmux.conf` this line: `set-option -g default-shell $SHELL`
+- Change gnome-terminal to run `tmux`
+  - open terminal > preferences > profiles > edit > command > mark "Run custom command instead of my shell" and write `tmux`
+
+- Install tmux plugin manager
+  - https://github.com/tmux-plugins/tpm
+
+- Config tmux with powerline
+  - source "{repository_root}/powerline/bindings/tmux/powerline.conf" ([instructions](https://github.com/powerline/powerline/blob/develop/docs/source/usage/other.rst))
+
+
+## (Neo)Vim with plugins
+
+- Install NeoVim [Instructions](https://github.com/neovim/neovim/wiki/Installing-Neovim)
+  - add python module for plugins: `pip3 install neovim`
+- Install VimPlug [Instructions](https://github.com/junegunn/vim-plug)
+
+- Install vim-airline
+  - Add `Plug 'vim-airline/vim-airline'`
+  - let g:airline_powerline_fonts = 1
+
+- Install instant-markdown-d for vimplugin `npm i -g instant-markdown-d`
+
+```
+Plug 'junegunn/vim-easy-align'
+Plug 'junegunn/vim-github-dashboard'
+
+Plug 'vim-airline/vim-airline'
+Plug 'tpope/vim-fugitive'
+Plug 'SirVer/ultisnips'
+Plug 'honza/vim-snippets'
+Plug 'w0rp/ale'
+Plug 'scrooloose/nerdtree', { 'on':  'NERDTreeToggle' }
+Plug 'Xuyuanp/nerdtree-git-plugin', { 'on':  'NERDTreeToggle' }
+
+" nerdtree toggle
+map <C-n> :NERDTreeToggle<CR>
+```
