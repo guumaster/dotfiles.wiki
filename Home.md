@@ -1,0 +1,1 @@
+Accidentally deleted [this page](https://github.com/guumaster/new-dotfiles/wiki/Notes) with all the goodness. Hoping GitHub support is able to restore it. 
