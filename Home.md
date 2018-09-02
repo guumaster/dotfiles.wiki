@@ -49,6 +49,7 @@
 - Install NeoVim [Instructions](https://github.com/neovim/neovim/wiki/Installing-Neovim)
   - add python module for plugins: `pip3 install neovim`
 - Install VimPlug [Instructions](https://github.com/junegunn/vim-plug)
+  - WARNING: copy config to ./config/nvim after downloading.
 
 - Install vim-airline
   - Add `Plug 'vim-airline/vim-airline'`
