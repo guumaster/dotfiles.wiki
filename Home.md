@@ -30,6 +30,14 @@
    - go to [Powerlevel9k](https://github.com/bhilburn/powerlevel9k)
 - Install antigen [instructions](https://github.com/zsh-users/antigen)
 
+## FzF
+
+Install fzf by cloning the repo (don't use apt, it doesn't work well):
+```
+git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
+~/.fzf/install
+```
+
 
 ## Tmux & tmuxinator
 - Change tmux to use zsh
