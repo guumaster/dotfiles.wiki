@@ -26,9 +26,11 @@
   - Go to [ohmyzsh](http://ohmyz.sh/)
 - Change default shell to zsh
   - `chsh -s $(which zsh)`
-- Install Powerlevel9k
-   - go to [Powerlevel9k](https://github.com/bhilburn/powerlevel9k)
+- Install Powerlevel10k
+   - go to [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 - Install antigen [instructions](https://github.com/zsh-users/antigen)
+
+
 
 ## FzF
 
