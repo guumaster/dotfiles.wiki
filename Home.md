@@ -28,6 +28,7 @@
   - `chsh -s $(which zsh)`
 - Install Powerlevel10k
    - go to [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
+-configure p10k console with `p10k configure` 
 - Install antigen [instructions](https://github.com/zsh-users/antigen)
 
 
