@@ -83,3 +83,12 @@ Plug 'Xuyuanp/nerdtree-git-plugin', { 'on':  'NERDTreeToggle' }
 " nerdtree toggle
 map <C-n> :NERDTreeToggle<CR>
 ```
+
+## External monitors
+
+If you  have an external monitor. This worked for me:
+
+- Set your display mode as desired using `Settings > Devices > Displays`
+- Open a terminal window by pressing CtrlAltT and then type:
+- `sudo cp ~/.config/monitors.xml /var/lib/gdm3/.config`
+- Reboot the computer
