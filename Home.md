@@ -6,6 +6,7 @@
   - sudo apt-get install powerline
   - add powerline fonts [instructions](https://github.com/powerline/fonts)
   - add more nerd fonts [instructions](https://github.com/ryanoasis/nerd-fonts)
+    - use get nerd fonts [here](https://github.com/getnf/getnf)
 
 - Warning with UTF weird error on powerline characters
   - edit  `/usr/share/powerline/config_files/themes/powerline.json` and change segment_data > time > before > to "⏱ " instead of "⌚ " (some chars are wider and cause reload)
