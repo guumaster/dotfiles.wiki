@@ -1,4 +1,6 @@
- ## Installation list
+> **⏸️ STALLED** — This wiki has been superseded by version-controlled documentation in the repo. See [docs/](https://github.com/guumaster/dotfiles/tree/master/docs) for the current guides. This page is kept for historical reference only.
+
+## Installation list
 
 - Prepare your bare repo for config storage [instructions](https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare-repo/)
 
@@ -12,7 +14,7 @@
   - edit  `/usr/share/powerline/config_files/themes/powerline.json` and change segment_data > time > before > to "⏱ " instead of "⌚ " (some chars are wider and cause reload)
 
 - Install git diff-so-fancy [instructions](https://github.com/so-fancy/diff-so-fancy/)
-  
+
 - Install dircolors script [here](https://github.com/trapd00r/LS_COLORS)
 
 - Install gitignore.io [instructions](https://github.com/joeblau/gitignore.io)
@@ -21,7 +23,6 @@
 
 - install [todotxt-cli](http://todotxt.com/)
 
-
 ## Zsh
 - Install oh-my-zsh
   - Go to [ohmyzsh](http://ohmyz.sh/)
@@ -29,10 +30,8 @@
   - `chsh -s $(which zsh)`
 - Install Powerlevel10k
    - go to [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
--configure p10k console with `p10k configure` 
+-configure p10k console with `p10k configure`
 - Install antigen [instructions](https://github.com/zsh-users/antigen)
-
-
 
 ## FzF
 
@@ -41,7 +40,6 @@ Install fzf by cloning the repo (don't use apt, it doesn't work well):
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 ~/.fzf/install
 ```
-
 
 ## Tmux & tmuxinator
 - Change tmux to use zsh
@@ -54,7 +52,6 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 
 - Config tmux with powerline
   - source "{repository_root}/powerline/bindings/tmux/powerline.conf" ([instructions](https://github.com/powerline/powerline/blob/develop/docs/source/usage/other.rst))
-
 
 ## (Neo)Vim with plugins
 
@@ -87,7 +84,7 @@ map <C-n> :NERDTreeToggle<CR>
 
 ## External monitors
 
-If you  have an external monitor. This worked for me:
+If you have an external monitor. This worked for me:
 
 - Set your display mode as desired using `Settings > Devices > Displays`
 - Open a terminal window by pressing CtrlAltT and then type:
